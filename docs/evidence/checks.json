@@ -1,0 +1,58 @@
+{
+  "recorded_date": "2026-12-10",
+  "backend": {
+    "passed": 27,
+    "contract_checks": 26,
+    "native_process_scenarios": 1,
+    "real_database": "PostgreSQL 19.0",
+    "configured_database_tests_skipped": 0
+  },
+  "unconfigured_check": {
+    "standalone_passed": 9,
+    "database_dependent_skipped": 18
+  },
+  "frontend": {
+    "typecheck": "passed",
+    "production_build": "passed",
+    "browser_scenarios_passed": 14,
+    "test_retries": 0,
+    "viewports": [
+      320,
+      390,
+      768,
+      1440
+    ]
+  },
+  "python_advisory_check": {
+    "distributions": 29,
+    "known_vulnerabilities": 0
+  },
+  "npm_known_advisories": 0,
+  "screenshots": {
+    "approval-receipt.png": {
+      "width": 1440,
+      "height": 1050,
+      "sha256": "e4d6f96fe94d20494c05135123cee9f5b78cd0b8f17df6af0f427ae21b1a4741"
+    },
+    "integrations.png": {
+      "width": 1440,
+      "height": 1050,
+      "sha256": "98667024b2d231ec62d9f9c7e5a6230ace5bfa82dd141b334502374c5e3ea44a"
+    },
+    "mobile.png": {
+      "width": 390,
+      "height": 2527,
+      "sha256": "aeadb06a792833ed00e7e2724cbdfd0d5db93480413efc861f5ea5e5e3cc9d55"
+    },
+    "overview.png": {
+      "width": 1440,
+      "height": 1560,
+      "sha256": "d47489419f819c4145d20357d9fb3e704542b80244d28fa3611ea710b709f1f2"
+    },
+    "recovery.png": {
+      "width": 1440,
+      "height": 1050,
+      "sha256": "86192ed7292f6c0b48018835a253257bcf842be72caf650633a789e588978b2b"
+    }
+  }
+}

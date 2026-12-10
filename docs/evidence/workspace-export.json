@@ -1,0 +1,428 @@
+{
+  "application": "OpsRelay 0.1.0",
+  "scope": "Current authenticated workspace; synthetic reference-receiver workflow, no payment execution.",
+  "orders": [
+    {
+      "id": "e2d34737-1f2c-430f-ac34-199674c1bbad",
+      "workspace_id": "cab1223f-e7b7-4c58-9bed-d2c5c07bddfc",
+      "integration_id": "7863a546-4ec2-46bb-86e5-792bdfe27e5b",
+      "external_id": "demo_007",
+      "order_number": "NS-1047",
+      "customer": "Coast Supply",
+      "amount_cents": 183000,
+      "currency": "USD",
+      "payload_hash": "160d86b17d2693ab65e255fb143b3eef9841986ee35455999be80f36559f4968",
+      "status": "rejected",
+      "scenario": "success",
+      "created_at": "2026-12-10T20:20:10.214436+00:00",
+      "updated_at": "2026-12-10T20:20:17.863850+00:00",
+      "delivery_id": null,
+      "delivery_state": null,
+      "attempts": null,
+      "last_error": null
+    },
+    {
+      "id": "1739df6a-d9cc-466f-a2f6-337994cfb9c1",
+      "workspace_id": "cab1223f-e7b7-4c58-9bed-d2c5c07bddfc",
+      "integration_id": "7863a546-4ec2-46bb-86e5-792bdfe27e5b",
+      "external_id": "demo_006",
+      "order_number": "NS-1046",
+      "customer": "Atlas Workshop",
+      "amount_cents": 128000,
+      "currency": "USD",
+      "payload_hash": "768f10d90d058d657dd356863bd09ecad696c45e609c56358273daf343ae4872",
+      "status": "pending_approval",
+      "scenario": "success",
+      "created_at": "2026-12-10T20:20:10.198337+00:00",
+      "updated_at": "2026-12-10T20:20:10.198337+00:00",
+      "delivery_id": null,
+      "delivery_state": null,
+      "attempts": null,
+      "last_error": null
+    },
+    {
+      "id": "f5803644-0ae9-42f6-a83f-d6a8274a77cb",
+      "workspace_id": "cab1223f-e7b7-4c58-9bed-d2c5c07bddfc",
+      "integration_id": "7863a546-4ec2-46bb-86e5-792bdfe27e5b",
+      "external_id": "demo_005",
+      "order_number": "NS-1045",
+      "customer": "Ember Studio",
+      "amount_cents": 590000,
+      "currency": "USD",
+      "payload_hash": "f45fa4ffa82e2e39a55faf425a0e1d5f5b89b50e67da79421ea2421f164f72a7",
+      "status": "pending_approval",
+      "scenario": "success",
+      "created_at": "2026-12-10T20:20:10.182137+00:00",
+      "updated_at": "2026-12-10T20:20:10.182137+00:00",
+      "delivery_id": null,
+      "delivery_state": null,
+      "attempts": null,
+      "last_error": null
+    },
+    {
+      "id": "03d323e3-5469-4eca-9d44-571821463d2c",
+      "workspace_id": "cab1223f-e7b7-4c58-9bed-d2c5c07bddfc",
+      "integration_id": "7863a546-4ec2-46bb-86e5-792bdfe27e5b",
+      "external_id": "demo_004",
+      "order_number": "NS-1044",
+      "customer": "Aperture Labs",
+      "amount_cents": 245000,
+      "currency": "USD",
+      "payload_hash": "8d1e34b0c96a11dce48a0ff0a6f8f06dada4f36a0a127b6dd11192610295a3da",
+      "status": "delivered",
+      "scenario": "success",
+      "created_at": "2026-12-10T20:20:10.166364+00:00",
+      "updated_at": "2026-12-10T20:20:16.274463+00:00",
+      "delivery_id": "6c9b973b-17e0-4825-a049-58bfb69e995e",
+      "delivery_state": "delivered",
+      "attempts": 1,
+      "last_error": null
+    },
+    {
+      "id": "ae626bb0-1fbf-4acd-a00f-2212883e0a7f",
+      "workspace_id": "cab1223f-e7b7-4c58-9bed-d2c5c07bddfc",
+      "integration_id": "7863a546-4ec2-46bb-86e5-792bdfe27e5b",
+      "external_id": "demo_003",
+      "order_number": "NS-1043",
+      "customer": "Vale Office",
+      "amount_cents": 76000,
+      "currency": "USD",
+      "payload_hash": "3b268f1be6e526e3edf5b7485d3c6bc53824c847b5621afe93eec0b1c155c930",
+      "status": "delivered",
+      "scenario": "permanent",
+      "created_at": "2026-12-10T20:20:10.150552+00:00",
+      "updated_at": "2026-12-10T20:20:18.726346+00:00",
+      "delivery_id": "7f69f317-a6a0-4555-b7f0-d01fe3290b88",
+      "delivery_state": "delivered",
+      "attempts": 1,
+      "last_error": null
+    },
+    {
+      "id": "bd5603f8-9bda-4ef5-bb14-8e20740bae0d",
+      "workspace_id": "cab1223f-e7b7-4c58-9bed-d2c5c07bddfc",
+      "integration_id": "7863a546-4ec2-46bb-86e5-792bdfe27e5b",
+      "external_id": "demo_002",
+      "order_number": "NS-1042",
+      "customer": "Clay Works",
+      "amount_cents": 32000,
+      "currency": "USD",
+      "payload_hash": "de5be56c8423bd79b313212c2e5deb2df159db16412030251a5339c6af597f97",
+      "status": "delivered",
+      "scenario": "transient",
+      "created_at": "2026-12-10T20:20:10.134632+00:00",
+      "updated_at": "2026-12-10T20:20:14.897562+00:00",
+      "delivery_id": "69c189c9-f4b7-4206-91b0-0e2b89b9980f",
+      "delivery_state": "delivered",
+      "attempts": 3,
+      "last_error": null
+    },
+    {
+      "id": "320b1c2d-502a-4ec3-a567-fd025bde32a8",
+      "workspace_id": "cab1223f-e7b7-4c58-9bed-d2c5c07bddfc",
+      "integration_id": "7863a546-4ec2-46bb-86e5-792bdfe27e5b",
+      "external_id": "demo_001",
+      "order_number": "NS-1041",
+      "customer": "Birch Design",
+      "amount_cents": 48000,
+      "currency": "USD",
+      "payload_hash": "4293d66ab0f8fef46c85cc55f3632865baee74c27a9c3ccb1dd10f092f63dda6",
+      "status": "delivered",
+      "scenario": "success",
+      "created_at": "2026-12-10T20:20:10.117655+00:00",
+      "updated_at": "2026-12-10T20:20:10.356997+00:00",
+      "delivery_id": "fcdc5c96-171d-445c-8209-38365170cf16",
+      "delivery_state": "delivered",
+      "attempts": 1,
+      "last_error": null
+    }
+  ],
+  "audit": [
+    {
+      "id": "8e1ef888-1974-47c9-984a-8ce4cf1737f6",
+      "action": "integration.updated",
+      "entity_id": "7863a546-4ec2-46bb-86e5-792bdfe27e5b",
+      "detail": {
+        "active": true,
+        "approval_threshold": 120000
+      },
+      "created_at": "2026-12-10T20:20:21.024329+00:00",
+      "actor": "Morgan Lee"
+    },
+    {
+      "id": "b4cd3aff-b58f-4dba-b3a2-aab830f63a9f",
+      "action": "integration.updated",
+      "entity_id": "7863a546-4ec2-46bb-86e5-792bdfe27e5b",
+      "detail": {
+        "active": false,
+        "approval_threshold": 120000
+      },
+      "created_at": "2026-12-10T20:20:20.874257+00:00",
+      "actor": "Morgan Lee"
+    },
+    {
+      "id": "e3be1ee7-0744-4801-93df-7aec0fc34d2e",
+      "action": "delivery.delivered",
+      "entity_id": "7f69f317-a6a0-4555-b7f0-d01fe3290b88",
+      "detail": {
+        "attempt": 1,
+        "generation": 2,
+        "duration_ms": 13,
+        "http_status": 200
+      },
+      "created_at": "2026-12-10T20:20:18.726346+00:00",
+      "actor": null
+    },
+    {
+      "id": "9ffa5c03-15d9-43af-a366-d2d005f34f22",
+      "action": "delivery.replayed",
+      "entity_id": "7f69f317-a6a0-4555-b7f0-d01fe3290b88",
+      "detail": {},
+      "created_at": "2026-12-10T20:20:18.604502+00:00",
+      "actor": "Morgan Lee"
+    },
+    {
+      "id": "30828adb-525f-4276-8a6f-5b0263193655",
+      "action": "demo.receiver_recovered",
+      "entity_id": "7f69f317-a6a0-4555-b7f0-d01fe3290b88",
+      "detail": {},
+      "created_at": "2026-12-10T20:20:18.424943+00:00",
+      "actor": "Morgan Lee"
+    },
+    {
+      "id": "42539588-d870-4eb2-9ab8-81fcf9ce1609",
+      "action": "order.rejected",
+      "entity_id": "e2d34737-1f2c-430f-ac34-199674c1bbad",
+      "detail": {
+        "note": "Synthetic request rejected during the reference review."
+      },
+      "created_at": "2026-12-10T20:20:17.863850+00:00",
+      "actor": "Morgan Lee"
+    },
+    {
+      "id": "3103ce79-059b-4b97-aba7-c178cb800ec7",
+      "action": "delivery.delivered",
+      "entity_id": "6c9b973b-17e0-4825-a049-58bfb69e995e",
+      "detail": {
+        "attempt": 1,
+        "generation": 1,
+        "duration_ms": 13,
+        "http_status": 200
+      },
+      "created_at": "2026-12-10T20:20:16.274463+00:00",
+      "actor": null
+    },
+    {
+      "id": "dfbcbfac-2491-4dd5-809a-ae94a247c9ee",
+      "action": "order.approved",
+      "entity_id": "03d323e3-5469-4eca-9d44-571821463d2c",
+      "detail": {
+        "note": "Synthetic purchase checked against the reference policy."
+      },
+      "created_at": "2026-12-10T20:20:16.196260+00:00",
+      "actor": "Avery Stone"
+    },
+    {
+      "id": "a042e4a5-0889-4e69-8290-ea8efba6860a",
+      "action": "delivery.dead_letter",
+      "entity_id": "7f69f317-a6a0-4555-b7f0-d01fe3290b88",
+      "detail": {
+        "attempt": 3,
+        "generation": 1,
+        "duration_ms": 15,
+        "http_status": 503
+      },
+      "created_at": "2026-12-10T20:20:15.142492+00:00",
+      "actor": null
+    },
+    {
+      "id": "39b01830-7c77-4ed2-aa25-f927b1b2be46",
+      "action": "delivery.delivered",
+      "entity_id": "69c189c9-f4b7-4206-91b0-0e2b89b9980f",
+      "detail": {
+        "attempt": 3,
+        "generation": 1,
+        "duration_ms": 14,
+        "http_status": 200
+      },
+      "created_at": "2026-12-10T20:20:14.897562+00:00",
+      "actor": null
+    },
+    {
+      "id": "60fbc801-526b-4b6b-b0e1-e3e2118e9d82",
+      "action": "delivery.retry_wait",
+      "entity_id": "7f69f317-a6a0-4555-b7f0-d01fe3290b88",
+      "detail": {
+        "attempt": 2,
+        "generation": 1,
+        "duration_ms": 13,
+        "http_status": 503
+      },
+      "created_at": "2026-12-10T20:20:12.000577+00:00",
+      "actor": null
+    },
+    {
+      "id": "bec53512-6c84-4b60-9e91-688f7283d242",
+      "action": "delivery.retry_wait",
+      "entity_id": "69c189c9-f4b7-4206-91b0-0e2b89b9980f",
+      "detail": {
+        "attempt": 2,
+        "generation": 1,
+        "duration_ms": 15,
+        "http_status": 503
+      },
+      "created_at": "2026-12-10T20:20:11.761896+00:00",
+      "actor": null
+    },
+    {
+      "id": "837f775f-3c7e-40d9-9d09-c7ca312616c8",
+      "action": "delivery.retry_wait",
+      "entity_id": "7f69f317-a6a0-4555-b7f0-d01fe3290b88",
+      "detail": {
+        "attempt": 1,
+        "generation": 1,
+        "duration_ms": 14,
+        "http_status": 503
+      },
+      "created_at": "2026-12-10T20:20:10.847650+00:00",
+      "actor": null
+    },
+    {
+      "id": "01e5f8c0-5336-4569-95d6-71a5227d15a3",
+      "action": "delivery.retry_wait",
+      "entity_id": "69c189c9-f4b7-4206-91b0-0e2b89b9980f",
+      "detail": {
+        "attempt": 1,
+        "generation": 1,
+        "duration_ms": 13,
+        "http_status": 503
+      },
+      "created_at": "2026-12-10T20:20:10.604225+00:00",
+      "actor": null
+    },
+    {
+      "id": "ff4bb2b7-2606-43e0-8747-8610779688cd",
+      "action": "delivery.delivered",
+      "entity_id": "fcdc5c96-171d-445c-8209-38365170cf16",
+      "detail": {
+        "attempt": 1,
+        "generation": 1,
+        "duration_ms": 16,
+        "http_status": 200
+      },
+      "created_at": "2026-12-10T20:20:10.356997+00:00",
+      "actor": null
+    },
+    {
+      "id": "b5c33081-4046-4280-a5f7-70f98e4825e9",
+      "action": "order.received",
+      "entity_id": "e2d34737-1f2c-430f-ac34-199674c1bbad",
+      "detail": {
+        "number": "NS-1047",
+        "status": "pending_approval",
+        "synthetic_receiver_scenario": "success"
+      },
+      "created_at": "2026-12-10T20:20:10.214436+00:00",
+      "actor": null
+    },
+    {
+      "id": "33e1ca9c-24f7-433b-8eeb-94117398e17d",
+      "action": "order.received",
+      "entity_id": "1739df6a-d9cc-466f-a2f6-337994cfb9c1",
+      "detail": {
+        "number": "NS-1046",
+        "status": "pending_approval",
+        "synthetic_receiver_scenario": "success"
+      },
+      "created_at": "2026-12-10T20:20:10.198337+00:00",
+      "actor": null
+    },
+    {
+      "id": "b31cc450-a477-46ea-9a3f-fd85f15626df",
+      "action": "order.received",
+      "entity_id": "f5803644-0ae9-42f6-a83f-d6a8274a77cb",
+      "detail": {
+        "number": "NS-1045",
+        "status": "pending_approval",
+        "synthetic_receiver_scenario": "success"
+      },
+      "created_at": "2026-12-10T20:20:10.182137+00:00",
+      "actor": null
+    },
+    {
+      "id": "77085bd4-832b-4f6b-a030-d8aa1f3e6037",
+      "action": "order.received",
+      "entity_id": "03d323e3-5469-4eca-9d44-571821463d2c",
+      "detail": {
+        "number": "NS-1044",
+        "status": "pending_approval",
+        "synthetic_receiver_scenario": "success"
+      },
+      "created_at": "2026-12-10T20:20:10.166364+00:00",
+      "actor": null
+    },
+    {
+      "id": "6c419a6f-e03d-44bd-bef3-c6a4e962b395",
+      "action": "order.received",
+      "entity_id": "ae626bb0-1fbf-4acd-a00f-2212883e0a7f",
+      "detail": {
+        "number": "NS-1043",
+        "status": "queued",
+        "synthetic_receiver_scenario": "permanent"
+      },
+      "created_at": "2026-12-10T20:20:10.150552+00:00",
+      "actor": null
+    },
+    {
+      "id": "95c8a738-d0fe-4ff0-ab25-ceefa401fa18",
+      "action": "order.received",
+      "entity_id": "bd5603f8-9bda-4ef5-bb14-8e20740bae0d",
+      "detail": {
+        "number": "NS-1042",
+        "status": "queued",
+        "synthetic_receiver_scenario": "transient"
+      },
+      "created_at": "2026-12-10T20:20:10.134632+00:00",
+      "actor": null
+    },
+    {
+      "id": "fc32d852-a4a8-4c91-845d-5c5ae2224c5a",
+      "action": "order.received",
+      "entity_id": "320b1c2d-502a-4ec3-a567-fd025bde32a8",
+      "detail": {
+        "number": "NS-1041",
+        "status": "queued",
+        "synthetic_receiver_scenario": "success"
+      },
+      "created_at": "2026-12-10T20:20:10.117655+00:00",
+      "actor": null
+    },
+    {
+      "id": "344c7102-ba3c-48c7-b0a0-582a6f48aff4",
+      "action": "member.created",
+      "entity_id": "eb4938c7-49c6-46dd-8ce0-ef998009e25d",
+      "detail": {
+        "role": "viewer"
+      },
+      "created_at": "2026-12-10T20:20:08.993888+00:00",
+      "actor": "Morgan Lee"
+    },
+    {
+      "id": "c487a7b3-eb9e-4885-b28c-556889ddfef5",
+      "action": "member.created",
+      "entity_id": "d94fcf24-415a-4264-a397-745afd0bf62e",
+      "detail": {
+        "role": "operator"
+      },
+      "created_at": "2026-12-10T20:20:08.977706+00:00",
+      "actor": "Morgan Lee"
+    },
+    {
+      "id": "9032d40f-292f-4369-b143-2cec6ef47691",
+      "action": "workspace.created",
+      "entity_id": "cab1223f-e7b7-4c58-9bed-d2c5c07bddfc",
+      "detail": {},
+      "created_at": "2026-12-10T20:20:08.923094+00:00",
+      "actor": "Morgan Lee"
+    }
+  ]
+}

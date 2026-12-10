@@ -1,0 +1,6 @@
+{
+  "source": "https://github.com/PostgresApp/PostgresApp/releases/tag/v3.0",
+  "asset": "Postgres-3.0-19.dmg",
+  "sha256": "403ac1942c2d505d1784e1c71f2792f88c4d8f87eb4be83a0e7db1114bacf031",
+  "scope": "Local verification tooling only; no binary included in repository"
+}

@@ -1,0 +1,30 @@
+{
+  "database": "PostgreSQL",
+  "application_role_bypasses_rls": false,
+  "signedInboundHttp": true,
+  "eventDeduplication": true,
+  "approvalCreatesActualDelivery": true,
+  "rejectionHasNoDelivery": true,
+  "viewerMutationDenied": true,
+  "otherCompanyCannotReadOrders": true,
+  "transientHttpStatuses": [
+    503,
+    503,
+    200
+  ],
+  "deadLetterAndReplayStatuses": [
+    503,
+    503,
+    503,
+    200
+  ],
+  "replayPreservesDeliveryIdentifier": true,
+  "crashAfterReceiverAcceptedBeforeSenderRecorded": true,
+  "expiredLeaseRecovered": true,
+  "receiverEffectDeduplicated": true,
+  "sessionAndAuditSurviveProcessCrash": true,
+  "crashRecoveryAttempts": [
+    "lease_expired",
+    "delivered"
+  ]
+}
