@@ -21,7 +21,8 @@
       390,
       768,
       1440
-    ]
+    ],
+    "signout_at_all_viewports": true
   },
   "python_advisory_check": {
     "distributions": 29,
@@ -32,27 +33,27 @@
     "approval-receipt.png": {
       "width": 1440,
       "height": 1050,
-      "sha256": "e4d6f96fe94d20494c05135123cee9f5b78cd0b8f17df6af0f427ae21b1a4741"
+      "sha256": "0213360844b74f90ad16346a54b900926881015389761b440fb4d51e44560ebc"
     },
     "integrations.png": {
       "width": 1440,
       "height": 1050,
-      "sha256": "98667024b2d231ec62d9f9c7e5a6230ace5bfa82dd141b334502374c5e3ea44a"
+      "sha256": "39780ff2d4aa4715f48351610e215706586ad111ab40ad4848d49d85c998327b"
     },
     "mobile.png": {
       "width": 390,
       "height": 2527,
-      "sha256": "aeadb06a792833ed00e7e2724cbdfd0d5db93480413efc861f5ea5e5e3cc9d55"
+      "sha256": "e1c5fcb6c5d1dbc513574b3343bf2d8fdc7556989bbd0b9b5863743b761ad93d"
     },
     "overview.png": {
       "width": 1440,
       "height": 1560,
-      "sha256": "d47489419f819c4145d20357d9fb3e704542b80244d28fa3611ea710b709f1f2"
+      "sha256": "2170e115164084bb72bd4e01ede3e4c2b17322bbf02aed07af73a744f4ebe8a1"
     },
     "recovery.png": {
       "width": 1440,
       "height": 1050,
-      "sha256": "86192ed7292f6c0b48018835a253257bcf842be72caf650633a789e588978b2b"
+      "sha256": "13f441b5cb355063993558f30afd276f81082baba04324cbea44f886a2807d89"
     }
   }
 }

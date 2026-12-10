@@ -3,9 +3,9 @@
   "scope": "Current authenticated workspace; synthetic reference-receiver workflow, no payment execution.",
   "orders": [
     {
-      "id": "e2d34737-1f2c-430f-ac34-199674c1bbad",
-      "workspace_id": "cab1223f-e7b7-4c58-9bed-d2c5c07bddfc",
-      "integration_id": "7863a546-4ec2-46bb-86e5-792bdfe27e5b",
+      "id": "d14ecb36-18bb-443f-be59-bb26f55f023b",
+      "workspace_id": "22ccb2c7-3661-4d7d-aabb-38e26d59fd55",
+      "integration_id": "ed08fa48-3cf2-4107-8416-c41385271ccc",
       "external_id": "demo_007",
       "order_number": "NS-1047",
       "customer": "Coast Supply",
@@ -14,17 +14,17 @@
       "payload_hash": "160d86b17d2693ab65e255fb143b3eef9841986ee35455999be80f36559f4968",
       "status": "rejected",
       "scenario": "success",
-      "created_at": "2026-12-10T20:20:10.214436+00:00",
-      "updated_at": "2026-12-10T20:20:17.863850+00:00",
+      "created_at": "2026-12-10T20:34:00.363729+00:00",
+      "updated_at": "2026-12-10T20:34:08.416857+00:00",
       "delivery_id": null,
       "delivery_state": null,
       "attempts": null,
       "last_error": null
     },
     {
-      "id": "1739df6a-d9cc-466f-a2f6-337994cfb9c1",
-      "workspace_id": "cab1223f-e7b7-4c58-9bed-d2c5c07bddfc",
-      "integration_id": "7863a546-4ec2-46bb-86e5-792bdfe27e5b",
+      "id": "270f4ca1-c243-41e6-b71a-10f9b4fdb053",
+      "workspace_id": "22ccb2c7-3661-4d7d-aabb-38e26d59fd55",
+      "integration_id": "ed08fa48-3cf2-4107-8416-c41385271ccc",
       "external_id": "demo_006",
       "order_number": "NS-1046",
       "customer": "Atlas Workshop",
@@ -33,17 +33,17 @@
       "payload_hash": "768f10d90d058d657dd356863bd09ecad696c45e609c56358273daf343ae4872",
       "status": "pending_approval",
       "scenario": "success",
-      "created_at": "2026-12-10T20:20:10.198337+00:00",
-      "updated_at": "2026-12-10T20:20:10.198337+00:00",
+      "created_at": "2026-12-10T20:34:00.348014+00:00",
+      "updated_at": "2026-12-10T20:34:00.348014+00:00",
       "delivery_id": null,
       "delivery_state": null,
       "attempts": null,
       "last_error": null
     },
     {
-      "id": "f5803644-0ae9-42f6-a83f-d6a8274a77cb",
-      "workspace_id": "cab1223f-e7b7-4c58-9bed-d2c5c07bddfc",
-      "integration_id": "7863a546-4ec2-46bb-86e5-792bdfe27e5b",
+      "id": "dde97e2d-0d43-4f38-8745-dc21d026f071",
+      "workspace_id": "22ccb2c7-3661-4d7d-aabb-38e26d59fd55",
+      "integration_id": "ed08fa48-3cf2-4107-8416-c41385271ccc",
       "external_id": "demo_005",
       "order_number": "NS-1045",
       "customer": "Ember Studio",
@@ -52,17 +52,17 @@
       "payload_hash": "f45fa4ffa82e2e39a55faf425a0e1d5f5b89b50e67da79421ea2421f164f72a7",
       "status": "pending_approval",
       "scenario": "success",
-      "created_at": "2026-12-10T20:20:10.182137+00:00",
-      "updated_at": "2026-12-10T20:20:10.182137+00:00",
+      "created_at": "2026-12-10T20:34:00.332581+00:00",
+      "updated_at": "2026-12-10T20:34:00.332581+00:00",
       "delivery_id": null,
       "delivery_state": null,
       "attempts": null,
       "last_error": null
     },
     {
-      "id": "03d323e3-5469-4eca-9d44-571821463d2c",
-      "workspace_id": "cab1223f-e7b7-4c58-9bed-d2c5c07bddfc",
-      "integration_id": "7863a546-4ec2-46bb-86e5-792bdfe27e5b",
+      "id": "2662e654-6b46-4fdd-ac47-0dfdd291a425",
+      "workspace_id": "22ccb2c7-3661-4d7d-aabb-38e26d59fd55",
+      "integration_id": "ed08fa48-3cf2-4107-8416-c41385271ccc",
       "external_id": "demo_004",
       "order_number": "NS-1044",
       "customer": "Aperture Labs",
@@ -71,17 +71,17 @@
       "payload_hash": "8d1e34b0c96a11dce48a0ff0a6f8f06dada4f36a0a127b6dd11192610295a3da",
       "status": "delivered",
       "scenario": "success",
-      "created_at": "2026-12-10T20:20:10.166364+00:00",
-      "updated_at": "2026-12-10T20:20:16.274463+00:00",
-      "delivery_id": "6c9b973b-17e0-4825-a049-58bfb69e995e",
+      "created_at": "2026-12-10T20:34:00.317029+00:00",
+      "updated_at": "2026-12-10T20:34:06.831653+00:00",
+      "delivery_id": "ca2ed709-1eda-4347-965c-c0e454ba1621",
       "delivery_state": "delivered",
       "attempts": 1,
       "last_error": null
     },
     {
-      "id": "ae626bb0-1fbf-4acd-a00f-2212883e0a7f",
-      "workspace_id": "cab1223f-e7b7-4c58-9bed-d2c5c07bddfc",
-      "integration_id": "7863a546-4ec2-46bb-86e5-792bdfe27e5b",
+      "id": "4030c958-2c64-4cf8-8ea4-2f9f965f7e59",
+      "workspace_id": "22ccb2c7-3661-4d7d-aabb-38e26d59fd55",
+      "integration_id": "ed08fa48-3cf2-4107-8416-c41385271ccc",
       "external_id": "demo_003",
       "order_number": "NS-1043",
       "customer": "Vale Office",
@@ -90,17 +90,17 @@
       "payload_hash": "3b268f1be6e526e3edf5b7485d3c6bc53824c847b5621afe93eec0b1c155c930",
       "status": "delivered",
       "scenario": "permanent",
-      "created_at": "2026-12-10T20:20:10.150552+00:00",
-      "updated_at": "2026-12-10T20:20:18.726346+00:00",
-      "delivery_id": "7f69f317-a6a0-4555-b7f0-d01fe3290b88",
+      "created_at": "2026-12-10T20:34:00.301317+00:00",
+      "updated_at": "2026-12-10T20:34:09.510232+00:00",
+      "delivery_id": "08f5749f-2b27-4da9-a308-6a550f44a2f4",
       "delivery_state": "delivered",
       "attempts": 1,
       "last_error": null
     },
     {
-      "id": "bd5603f8-9bda-4ef5-bb14-8e20740bae0d",
-      "workspace_id": "cab1223f-e7b7-4c58-9bed-d2c5c07bddfc",
-      "integration_id": "7863a546-4ec2-46bb-86e5-792bdfe27e5b",
+      "id": "80d2198d-cf3f-4764-b7f9-fe40d2cbe4da",
+      "workspace_id": "22ccb2c7-3661-4d7d-aabb-38e26d59fd55",
+      "integration_id": "ed08fa48-3cf2-4107-8416-c41385271ccc",
       "external_id": "demo_002",
       "order_number": "NS-1042",
       "customer": "Clay Works",
@@ -109,17 +109,17 @@
       "payload_hash": "de5be56c8423bd79b313212c2e5deb2df159db16412030251a5339c6af597f97",
       "status": "delivered",
       "scenario": "transient",
-      "created_at": "2026-12-10T20:20:10.134632+00:00",
-      "updated_at": "2026-12-10T20:20:14.897562+00:00",
-      "delivery_id": "69c189c9-f4b7-4206-91b0-0e2b89b9980f",
+      "created_at": "2026-12-10T20:34:00.285177+00:00",
+      "updated_at": "2026-12-10T20:34:05.022303+00:00",
+      "delivery_id": "5284ef82-1c2b-4ef2-a9c0-e9f86356ad2a",
       "delivery_state": "delivered",
       "attempts": 3,
       "last_error": null
     },
     {
-      "id": "320b1c2d-502a-4ec3-a567-fd025bde32a8",
-      "workspace_id": "cab1223f-e7b7-4c58-9bed-d2c5c07bddfc",
-      "integration_id": "7863a546-4ec2-46bb-86e5-792bdfe27e5b",
+      "id": "705a09d0-e3dc-4ed7-bae6-af310b34af77",
+      "workspace_id": "22ccb2c7-3661-4d7d-aabb-38e26d59fd55",
+      "integration_id": "ed08fa48-3cf2-4107-8416-c41385271ccc",
       "external_id": "demo_001",
       "order_number": "NS-1041",
       "customer": "Birch Design",
@@ -128,9 +128,9 @@
       "payload_hash": "4293d66ab0f8fef46c85cc55f3632865baee74c27a9c3ccb1dd10f092f63dda6",
       "status": "delivered",
       "scenario": "success",
-      "created_at": "2026-12-10T20:20:10.117655+00:00",
-      "updated_at": "2026-12-10T20:20:10.356997+00:00",
-      "delivery_id": "fcdc5c96-171d-445c-8209-38365170cf16",
+      "created_at": "2026-12-10T20:34:00.267920+00:00",
+      "updated_at": "2026-12-10T20:34:00.467052+00:00",
+      "delivery_id": "46430dc0-ab86-457c-a038-a8aa850fef67",
       "delivery_state": "delivered",
       "attempts": 1,
       "last_error": null
@@ -138,290 +138,290 @@
   ],
   "audit": [
     {
-      "id": "8e1ef888-1974-47c9-984a-8ce4cf1737f6",
+      "id": "af5b8b16-5443-466b-aed8-0b0106c093f3",
       "action": "integration.updated",
-      "entity_id": "7863a546-4ec2-46bb-86e5-792bdfe27e5b",
+      "entity_id": "ed08fa48-3cf2-4107-8416-c41385271ccc",
       "detail": {
         "active": true,
         "approval_threshold": 120000
       },
-      "created_at": "2026-12-10T20:20:21.024329+00:00",
+      "created_at": "2026-12-10T20:34:11.658590+00:00",
       "actor": "Morgan Lee"
     },
     {
-      "id": "b4cd3aff-b58f-4dba-b3a2-aab830f63a9f",
+      "id": "86359730-c64d-4d37-b211-10fa064c7999",
       "action": "integration.updated",
-      "entity_id": "7863a546-4ec2-46bb-86e5-792bdfe27e5b",
+      "entity_id": "ed08fa48-3cf2-4107-8416-c41385271ccc",
       "detail": {
         "active": false,
         "approval_threshold": 120000
       },
-      "created_at": "2026-12-10T20:20:20.874257+00:00",
+      "created_at": "2026-12-10T20:34:11.508436+00:00",
       "actor": "Morgan Lee"
     },
     {
-      "id": "e3be1ee7-0744-4801-93df-7aec0fc34d2e",
+      "id": "d582f263-05f0-4955-bfef-bdb184b9612b",
       "action": "delivery.delivered",
-      "entity_id": "7f69f317-a6a0-4555-b7f0-d01fe3290b88",
+      "entity_id": "08f5749f-2b27-4da9-a308-6a550f44a2f4",
       "detail": {
         "attempt": 1,
         "generation": 2,
         "duration_ms": 13,
         "http_status": 200
       },
-      "created_at": "2026-12-10T20:20:18.726346+00:00",
+      "created_at": "2026-12-10T20:34:09.510232+00:00",
       "actor": null
     },
     {
-      "id": "9ffa5c03-15d9-43af-a366-d2d005f34f22",
+      "id": "bb66925c-6135-40ca-9712-48a4f647be96",
       "action": "delivery.replayed",
-      "entity_id": "7f69f317-a6a0-4555-b7f0-d01fe3290b88",
+      "entity_id": "08f5749f-2b27-4da9-a308-6a550f44a2f4",
       "detail": {},
-      "created_at": "2026-12-10T20:20:18.604502+00:00",
+      "created_at": "2026-12-10T20:34:09.294464+00:00",
       "actor": "Morgan Lee"
     },
     {
-      "id": "30828adb-525f-4276-8a6f-5b0263193655",
+      "id": "d78e1338-d11a-4738-97fa-211503a91f5e",
       "action": "demo.receiver_recovered",
-      "entity_id": "7f69f317-a6a0-4555-b7f0-d01fe3290b88",
+      "entity_id": "08f5749f-2b27-4da9-a308-6a550f44a2f4",
       "detail": {},
-      "created_at": "2026-12-10T20:20:18.424943+00:00",
+      "created_at": "2026-12-10T20:34:09.118432+00:00",
       "actor": "Morgan Lee"
     },
     {
-      "id": "42539588-d870-4eb2-9ab8-81fcf9ce1609",
+      "id": "f7bbd494-ebf0-4617-a7ce-8d711d72c53c",
       "action": "order.rejected",
-      "entity_id": "e2d34737-1f2c-430f-ac34-199674c1bbad",
+      "entity_id": "d14ecb36-18bb-443f-be59-bb26f55f023b",
       "detail": {
         "note": "Synthetic request rejected during the reference review."
       },
-      "created_at": "2026-12-10T20:20:17.863850+00:00",
+      "created_at": "2026-12-10T20:34:08.416857+00:00",
       "actor": "Morgan Lee"
     },
     {
-      "id": "3103ce79-059b-4b97-aba7-c178cb800ec7",
+      "id": "990e6fed-355b-4f11-8cf5-46d0427536b5",
       "action": "delivery.delivered",
-      "entity_id": "6c9b973b-17e0-4825-a049-58bfb69e995e",
+      "entity_id": "ca2ed709-1eda-4347-965c-c0e454ba1621",
       "detail": {
         "attempt": 1,
         "generation": 1,
         "duration_ms": 13,
         "http_status": 200
       },
-      "created_at": "2026-12-10T20:20:16.274463+00:00",
+      "created_at": "2026-12-10T20:34:06.831653+00:00",
       "actor": null
     },
     {
-      "id": "dfbcbfac-2491-4dd5-809a-ae94a247c9ee",
+      "id": "e9017b7c-763a-4633-b967-8e16919fff25",
       "action": "order.approved",
-      "entity_id": "03d323e3-5469-4eca-9d44-571821463d2c",
+      "entity_id": "2662e654-6b46-4fdd-ac47-0dfdd291a425",
       "detail": {
         "note": "Synthetic purchase checked against the reference policy."
       },
-      "created_at": "2026-12-10T20:20:16.196260+00:00",
+      "created_at": "2026-12-10T20:34:06.718554+00:00",
       "actor": "Avery Stone"
     },
     {
-      "id": "a042e4a5-0889-4e69-8290-ea8efba6860a",
+      "id": "2d34794c-507c-4486-8220-ee4c92d846ed",
       "action": "delivery.dead_letter",
-      "entity_id": "7f69f317-a6a0-4555-b7f0-d01fe3290b88",
+      "entity_id": "08f5749f-2b27-4da9-a308-6a550f44a2f4",
       "detail": {
         "attempt": 3,
         "generation": 1,
         "duration_ms": 15,
         "http_status": 503
       },
-      "created_at": "2026-12-10T20:20:15.142492+00:00",
+      "created_at": "2026-12-10T20:34:05.268857+00:00",
       "actor": null
     },
     {
-      "id": "39b01830-7c77-4ed2-aa25-f927b1b2be46",
+      "id": "ec5eb2ac-a30d-4625-acb7-ec0a42ed0fb2",
       "action": "delivery.delivered",
-      "entity_id": "69c189c9-f4b7-4206-91b0-0e2b89b9980f",
+      "entity_id": "5284ef82-1c2b-4ef2-a9c0-e9f86356ad2a",
       "detail": {
         "attempt": 3,
         "generation": 1,
-        "duration_ms": 14,
+        "duration_ms": 13,
         "http_status": 200
       },
-      "created_at": "2026-12-10T20:20:14.897562+00:00",
+      "created_at": "2026-12-10T20:34:05.022303+00:00",
       "actor": null
     },
     {
-      "id": "60fbc801-526b-4b6b-b0e1-e3e2118e9d82",
+      "id": "e5b76e8f-38ec-4c28-8272-229a9d6dbd14",
       "action": "delivery.retry_wait",
-      "entity_id": "7f69f317-a6a0-4555-b7f0-d01fe3290b88",
-      "detail": {
-        "attempt": 2,
-        "generation": 1,
-        "duration_ms": 13,
-        "http_status": 503
-      },
-      "created_at": "2026-12-10T20:20:12.000577+00:00",
-      "actor": null
-    },
-    {
-      "id": "bec53512-6c84-4b60-9e91-688f7283d242",
-      "action": "delivery.retry_wait",
-      "entity_id": "69c189c9-f4b7-4206-91b0-0e2b89b9980f",
+      "entity_id": "08f5749f-2b27-4da9-a308-6a550f44a2f4",
       "detail": {
         "attempt": 2,
         "generation": 1,
         "duration_ms": 15,
         "http_status": 503
       },
-      "created_at": "2026-12-10T20:20:11.761896+00:00",
+      "created_at": "2026-12-10T20:34:02.120639+00:00",
       "actor": null
     },
     {
-      "id": "837f775f-3c7e-40d9-9d09-c7ca312616c8",
+      "id": "34966e5a-d753-47fe-9d15-4444e8936a95",
       "action": "delivery.retry_wait",
-      "entity_id": "7f69f317-a6a0-4555-b7f0-d01fe3290b88",
+      "entity_id": "5284ef82-1c2b-4ef2-a9c0-e9f86356ad2a",
+      "detail": {
+        "attempt": 2,
+        "generation": 1,
+        "duration_ms": 15,
+        "http_status": 503
+      },
+      "created_at": "2026-12-10T20:34:01.873373+00:00",
+      "actor": null
+    },
+    {
+      "id": "c18d06c9-5882-434d-b842-4fd3e1f5863b",
+      "action": "delivery.retry_wait",
+      "entity_id": "08f5749f-2b27-4da9-a308-6a550f44a2f4",
       "detail": {
         "attempt": 1,
         "generation": 1,
         "duration_ms": 14,
         "http_status": 503
       },
-      "created_at": "2026-12-10T20:20:10.847650+00:00",
+      "created_at": "2026-12-10T20:34:00.952473+00:00",
       "actor": null
     },
     {
-      "id": "01e5f8c0-5336-4569-95d6-71a5227d15a3",
+      "id": "54124ccf-8b47-41e5-9d0c-4325b5d3680f",
       "action": "delivery.retry_wait",
-      "entity_id": "69c189c9-f4b7-4206-91b0-0e2b89b9980f",
+      "entity_id": "5284ef82-1c2b-4ef2-a9c0-e9f86356ad2a",
+      "detail": {
+        "attempt": 1,
+        "generation": 1,
+        "duration_ms": 14,
+        "http_status": 503
+      },
+      "created_at": "2026-12-10T20:34:00.712136+00:00",
+      "actor": null
+    },
+    {
+      "id": "a66ddccd-aa33-4d87-873d-1f3c31501197",
+      "action": "delivery.delivered",
+      "entity_id": "46430dc0-ab86-457c-a038-a8aa850fef67",
       "detail": {
         "attempt": 1,
         "generation": 1,
         "duration_ms": 13,
-        "http_status": 503
-      },
-      "created_at": "2026-12-10T20:20:10.604225+00:00",
-      "actor": null
-    },
-    {
-      "id": "ff4bb2b7-2606-43e0-8747-8610779688cd",
-      "action": "delivery.delivered",
-      "entity_id": "fcdc5c96-171d-445c-8209-38365170cf16",
-      "detail": {
-        "attempt": 1,
-        "generation": 1,
-        "duration_ms": 16,
         "http_status": 200
       },
-      "created_at": "2026-12-10T20:20:10.356997+00:00",
+      "created_at": "2026-12-10T20:34:00.467052+00:00",
       "actor": null
     },
     {
-      "id": "b5c33081-4046-4280-a5f7-70f98e4825e9",
+      "id": "062f6050-f709-4b35-81c2-54a26d70f51a",
       "action": "order.received",
-      "entity_id": "e2d34737-1f2c-430f-ac34-199674c1bbad",
+      "entity_id": "d14ecb36-18bb-443f-be59-bb26f55f023b",
       "detail": {
         "number": "NS-1047",
         "status": "pending_approval",
         "synthetic_receiver_scenario": "success"
       },
-      "created_at": "2026-12-10T20:20:10.214436+00:00",
+      "created_at": "2026-12-10T20:34:00.363729+00:00",
       "actor": null
     },
     {
-      "id": "33e1ca9c-24f7-433b-8eeb-94117398e17d",
+      "id": "a5f7e1fe-9aec-4d0b-bd7e-70d4a9cebb89",
       "action": "order.received",
-      "entity_id": "1739df6a-d9cc-466f-a2f6-337994cfb9c1",
+      "entity_id": "270f4ca1-c243-41e6-b71a-10f9b4fdb053",
       "detail": {
         "number": "NS-1046",
         "status": "pending_approval",
         "synthetic_receiver_scenario": "success"
       },
-      "created_at": "2026-12-10T20:20:10.198337+00:00",
+      "created_at": "2026-12-10T20:34:00.348014+00:00",
       "actor": null
     },
     {
-      "id": "b31cc450-a477-46ea-9a3f-fd85f15626df",
+      "id": "ebd72a4f-c71a-4fa3-863a-2099c0519ab1",
       "action": "order.received",
-      "entity_id": "f5803644-0ae9-42f6-a83f-d6a8274a77cb",
+      "entity_id": "dde97e2d-0d43-4f38-8745-dc21d026f071",
       "detail": {
         "number": "NS-1045",
         "status": "pending_approval",
         "synthetic_receiver_scenario": "success"
       },
-      "created_at": "2026-12-10T20:20:10.182137+00:00",
+      "created_at": "2026-12-10T20:34:00.332581+00:00",
       "actor": null
     },
     {
-      "id": "77085bd4-832b-4f6b-a030-d8aa1f3e6037",
+      "id": "aaafea6c-e74f-4ef7-9e36-05194bcf4d51",
       "action": "order.received",
-      "entity_id": "03d323e3-5469-4eca-9d44-571821463d2c",
+      "entity_id": "2662e654-6b46-4fdd-ac47-0dfdd291a425",
       "detail": {
         "number": "NS-1044",
         "status": "pending_approval",
         "synthetic_receiver_scenario": "success"
       },
-      "created_at": "2026-12-10T20:20:10.166364+00:00",
+      "created_at": "2026-12-10T20:34:00.317029+00:00",
       "actor": null
     },
     {
-      "id": "6c419a6f-e03d-44bd-bef3-c6a4e962b395",
+      "id": "d27b700a-c348-473b-937d-693f84717796",
       "action": "order.received",
-      "entity_id": "ae626bb0-1fbf-4acd-a00f-2212883e0a7f",
+      "entity_id": "4030c958-2c64-4cf8-8ea4-2f9f965f7e59",
       "detail": {
         "number": "NS-1043",
         "status": "queued",
         "synthetic_receiver_scenario": "permanent"
       },
-      "created_at": "2026-12-10T20:20:10.150552+00:00",
+      "created_at": "2026-12-10T20:34:00.301317+00:00",
       "actor": null
     },
     {
-      "id": "95c8a738-d0fe-4ff0-ab25-ceefa401fa18",
+      "id": "6f7bbf05-a54c-43c9-b6bc-de70c045bf4b",
       "action": "order.received",
-      "entity_id": "bd5603f8-9bda-4ef5-bb14-8e20740bae0d",
+      "entity_id": "80d2198d-cf3f-4764-b7f9-fe40d2cbe4da",
       "detail": {
         "number": "NS-1042",
         "status": "queued",
         "synthetic_receiver_scenario": "transient"
       },
-      "created_at": "2026-12-10T20:20:10.134632+00:00",
+      "created_at": "2026-12-10T20:34:00.285177+00:00",
       "actor": null
     },
     {
-      "id": "fc32d852-a4a8-4c91-845d-5c5ae2224c5a",
+      "id": "ba0475d3-446a-4412-b842-3ee31ae5386b",
       "action": "order.received",
-      "entity_id": "320b1c2d-502a-4ec3-a567-fd025bde32a8",
+      "entity_id": "705a09d0-e3dc-4ed7-bae6-af310b34af77",
       "detail": {
         "number": "NS-1041",
         "status": "queued",
         "synthetic_receiver_scenario": "success"
       },
-      "created_at": "2026-12-10T20:20:10.117655+00:00",
+      "created_at": "2026-12-10T20:34:00.267920+00:00",
       "actor": null
     },
     {
-      "id": "344c7102-ba3c-48c7-b0a0-582a6f48aff4",
+      "id": "13e13083-9572-46f5-b9b4-a5535af67b10",
       "action": "member.created",
-      "entity_id": "eb4938c7-49c6-46dd-8ce0-ef998009e25d",
+      "entity_id": "140025b2-5802-48b4-bc23-87810ffe6912",
       "detail": {
         "role": "viewer"
       },
-      "created_at": "2026-12-10T20:20:08.993888+00:00",
+      "created_at": "2026-12-10T20:33:59.105521+00:00",
       "actor": "Morgan Lee"
     },
     {
-      "id": "c487a7b3-eb9e-4885-b28c-556889ddfef5",
+      "id": "8e708452-fabf-4a80-bc46-56b44c2046a4",
       "action": "member.created",
-      "entity_id": "d94fcf24-415a-4264-a397-745afd0bf62e",
+      "entity_id": "247fdcf4-8fc9-408f-b9de-2710ba06433f",
       "detail": {
         "role": "operator"
       },
-      "created_at": "2026-12-10T20:20:08.977706+00:00",
+      "created_at": "2026-12-10T20:33:59.089603+00:00",
       "actor": "Morgan Lee"
     },
     {
-      "id": "9032d40f-292f-4369-b143-2cec6ef47691",
+      "id": "fd1cb340-0d1a-426e-9350-b50557c4eeb7",
       "action": "workspace.created",
-      "entity_id": "cab1223f-e7b7-4c58-9bed-d2c5c07bddfc",
+      "entity_id": "22ccb2c7-3661-4d7d-aabb-38e26d59fd55",
       "detail": {},
-      "created_at": "2026-12-10T20:20:08.923094+00:00",
+      "created_at": "2026-12-10T20:33:59.034557+00:00",
       "actor": "Morgan Lee"
     }
   ]

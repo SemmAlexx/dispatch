@@ -3599,3 +3599,19 @@ h1 {
 .team-list p {
   color: #a080b0;
 }
+.mobile-signout {
+  display: none;
+}
+@media (max-width: 740px) {
+  .mobile-signout {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 28px;
+    height: 30px;
+    background: #f0e9f7;
+    border: 1px solid #e4d9ed;
+    border-radius: 5px;
+    color: #a183b4;
+  }
+}

@@ -832,6 +832,7 @@ export default function App() {
           </a>
           <div className="sidebar-user">
             <Initials name={identity.user.display_name} />
+
             <span>
               <strong>{identity.user.display_name}</strong>
               <small>{role[0].toUpperCase() + role.slice(1)} access</small>
@@ -855,6 +856,13 @@ export default function App() {
             </span>
             <span className={"role-pill " + role}>{role}</span>
             <Initials name={identity.user.display_name} />
+            <button
+              className="mobile-signout"
+              aria-label="Sign out"
+              onClick={signOut}
+            >
+              <Icon name="logout" size={15} />
+            </button>
           </div>
         </header>
         <div className="page-heading">
