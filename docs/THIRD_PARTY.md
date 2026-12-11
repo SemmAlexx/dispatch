@@ -1,7 +1,6 @@
 # Dependencies and licenses
 
-Review date: **2026-12-10**. Original application source, geometric SVG icons,
-CSS illustration and synthetic demonstration materials are MIT-licensed. No
+Review date: **2026-12-10**. Original application source, CSS and synthetic demonstration materials are MIT-licensed. Standard interface icons use Phosphor React 2.1.10 (MIT); the previous handcrafted SVG icon set was replaced. No
 private project code, client data, stock images or external fonts were copied.
 Dependencies and compiled output are not vendored in this repository.
 
@@ -40,3 +39,5 @@ not guarantee that no issue can exist or appear later.
 
 This is a dependency/license metadata review, not a legal opinion or a general
 security certification. No new rights were assigned to any private application.
+
+The generated visual in `docs/design/selected-concept.png` is a labelled design target. Actual application captures are used in the public walkthrough. System fonts are referenced without bundling font files. Phosphor React is restored from its exact npm lock and retains its upstream MIT notice in the installed package; no third-party source is vendored.

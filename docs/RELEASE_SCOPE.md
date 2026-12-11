@@ -1,4 +1,4 @@
-# OpsRelay 1.0 — released scope
+# Dispatch 1.0 — released scope
 
 ## Delivered product
 

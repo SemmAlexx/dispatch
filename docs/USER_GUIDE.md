@@ -1,4 +1,4 @@
-# OpsRelay 1.0 — user guide
+# Dispatch 1.0 — user guide
 
 A local multi-workspace order approval and delivery tool with signed intake, real PostgreSQL isolation, durable retries and an independent local receiver.
 

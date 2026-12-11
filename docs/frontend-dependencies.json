@@ -7,6 +7,13 @@
     "optional": false
   },
   {
+    "path": "node_modules/@phosphor-icons/react",
+    "version": "2.1.10",
+    "license": "MIT",
+    "dev": false,
+    "optional": false
+  },
+  {
     "path": "node_modules/@playwright/test",
     "version": "1.64.1",
     "license": "Apache-2.0",

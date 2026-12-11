@@ -12,7 +12,7 @@ validation, integrations, documentation and tests across business accounts. The
 second includes a broader commercial restaurant platform with multi-tenant
 architecture and integrations; its USD 10,000 figure is explicitly preliminary.
 
-OpsRelay demonstrates a narrower original operations core: real PostgreSQL RLS,
+Dispatch demonstrates a narrower original operations core: real PostgreSQL RLS,
 role-bound decisions, durable integration delivery and failure evidence. It does
 not claim to fulfill either complete client specification, reproduce their product,
 show work for those clients, or include their confidential materials.

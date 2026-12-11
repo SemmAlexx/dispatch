@@ -69,25 +69,6 @@ function Badge({ state }: { state: string }) {
     </span>
   );
 }
-function Initials({
-  name,
-  className = "",
-}: {
-  name: string;
-  className?: string;
-}) {
-  return (
-    <span className={"initials " + className}>
-      {name
-        .split(/\s+/)
-        .map((x) => x[0])
-        .join("")
-        .slice(0, 2)
-        .toUpperCase()}
-    </span>
-  );
-}
-
 function Auth({ onIdentity }: { onIdentity: (value: Identity) => void }) {
   const [mode, setMode] = useState<"login" | "register">("login"),
     [busy, setBusy] = useState(false),
@@ -119,8 +100,7 @@ function Auth({ onIdentity }: { onIdentity: (value: Identity) => void }) {
     <div className="auth-shell">
       <section className="auth-story">
         <a className="brand" href="/">
-          <Icon name="relay" size={29} />
-          OpsRelay<span>LOCAL</span>
+          Dispatch
         </a>
         <div className="auth-story-body">
           <p className="eyebrow">FROM INTAKE TO OUTCOME</p>
@@ -134,25 +114,7 @@ function Auth({ onIdentity }: { onIdentity: (value: Identity) => void }) {
             <br />
             reliable delivery into one workspace.
           </p>
-          <div className="auth-flow">
-            <div>
-              <Icon name="plug" />
-              <span>Signed intake</span>
-              <b>01</b>
-            </div>
-            <span className="flow-connector" />
-            <div>
-              <Icon name="shield" />
-              <span>Human approval</span>
-              <b>02</b>
-            </div>
-            <span className="flow-connector" />
-            <div>
-              <Icon name="check" />
-              <span>Delivery receipt</span>
-              <b>03</b>
-            </div>
-          </div>
+          <ol className="auth-sequence"><li>Signed intake</li><li>Recorded human approval</li><li>Independent receiver receipt</li></ol>
         </div>
         <p className="auth-story-footer">
           <Icon name="lock" size={14} />
@@ -161,9 +123,9 @@ function Auth({ onIdentity }: { onIdentity: (value: Identity) => void }) {
       </section>
       <main className="auth-main">
         <div className="auth-top">
-          <span>OpsRelay / Reference workspace</span>
+          <span>Dispatch / Reference workspace</span>
           <a
-            href="https://github.com/SemmAlexx/opsrelay"
+            href="https://github.com/SemmAlexx/dispatch"
             target="_blank"
             rel="noreferrer"
           >
@@ -282,7 +244,7 @@ function Auth({ onIdentity }: { onIdentity: (value: Identity) => void }) {
           </div>
         </section>
         <footer className="auth-footer">
-          OpsRelay 0.1 · PostgreSQL-backed reference application
+          Dispatch 1.2 · PostgreSQL-backed reference application
         </footer>
       </main>
     </div>
@@ -302,7 +264,7 @@ const OrderTable = ({
     <table className="orders-table">
       <thead>
         <tr>
-          <th>Order / customer</th>
+          <th>Order</th><th>Customer</th>
           <th>Value</th>
           <th>Status</th>
           <th>{approval ? "Received" : "Attempts"}</th>
@@ -314,9 +276,8 @@ const OrderTable = ({
           <tr key={order.id}>
             <td>
               <strong>{order.order_number}</strong>
-              <span>{order.customer}</span>
             </td>
-            <td className="money">
+            <td>{order.customer}</td><td className="money">
               {money(order.amount_cents)}
               <small>USD</small>
             </td>
@@ -661,7 +622,7 @@ export default function App() {
       const href = URL.createObjectURL(blob);
       const link = document.createElement("a");
       link.href = href;
-      link.download = "opsrelay-workspace.json";
+      link.download = "dispatch-workspace.json";
       link.click();
       setTimeout(() => URL.revokeObjectURL(href), 5000);
     } catch (e) {
@@ -738,12 +699,7 @@ export default function App() {
       <Icon name="box" size={37} />
       <h3>{title}</h3>
       <p>{body}</p>
-      {canOperate && orders.length === 0 && (
-        <button className="button primary" onClick={seed} disabled={mutating}>
-          Load sample orders
-          <Icon name="arrow" size={14} />
-        </button>
-      )}
+
     </div>
   );
   return (
@@ -751,127 +707,13 @@ export default function App() {
       <a className="skip-link" href="#main">
         Skip to workspace
       </a>
-      <aside className="sidebar" inert={Boolean(detailId || teamModal)}>
-        <a className="brand" href="/">
-          <Icon name="relay" size={25} />
-          OpsRelay<span>LOCAL</span>
-        </a>
-        <div className="workspace-switch">
-          <span className="workspace-avatar">
-            {workspace?.name.slice(0, 1)}
-          </span>
-          <label>
-            <span>WORKSPACE</span>
-            <select
-              aria-label="Active workspace"
-              value={workspaceId}
-              onChange={(e) => switchWorkspace(e.target.value)}
-            >
-              {identity.workspaces.map((w) => (
-                <option key={w.id} value={w.id}>
-                  {w.name}
-                </option>
-              ))}
-            </select>
-          </label>
-          <Icon name="down" size={12} />
-        </div>
-        <p className="nav-label">OPERATIONS</p>
-        <nav aria-label="Operations navigation">
-          {navigation.map(([key, icon, label]) => (
-            <button
-              key={key}
-              aria-label={label}
-              className={"nav-item " + (view === key ? "selected" : "")}
-              onClick={() => {
-                setView(key);
-                setSearch("");
-                setError(null);
-              }}
-            >
-              <Icon name={icon} size={17} />
-              <span>{label}</span>
-              {key === "approvals" && Boolean(overview?.pending_approvals) && (
-                <b>{overview?.pending_approvals}</b>
-              )}
-              {key === "deliveries" && Boolean(overview?.dead_letters) && <i />}
-            </button>
-          ))}
-        </nav>
-        <div className="sidebar-workflow">
-          <span className="tiny-label">ACTIVE WORKFLOW</span>
-          <div>
-            <Icon name="relay" size={16} />
-            <strong>Order → Fulfillment</strong>
-          </div>
-          <p>
-            <span
-              className={"dot " + (integrations[0]?.active ? "green" : "amber")}
-            />
-            {integrations[0]?.active
-              ? "Intake accepting events"
-              : "Intake paused"}
-          </p>
-          <small>
-            Manual review above{" "}
-            {integrations[0] ? money(integrations[0].approval_threshold) : "…"}
-          </small>
-        </div>
-        <div className="sidebar-footer">
-          <span className="database-label">
-            <Icon name="shield" size={13} />
-            PostgreSQL workspace isolation
-          </span>
-          <a
-            href="https://github.com/SemmAlexx/opsrelay"
-            target="_blank"
-            rel="noreferrer"
-          >
-            Source & handover
-            <Icon name="arrow" size={12} />
-          </a>
-          <div className="sidebar-user">
-            <Initials name={identity.user.display_name} />
-
-            <span>
-              <strong>{identity.user.display_name}</strong>
-              <small>{role[0].toUpperCase() + role.slice(1)} access</small>
-            </span>
-            <button onClick={signOut} aria-label="Sign out">
-              <Icon name="logout" size={15} />
-            </button>
-          </div>
-        </div>
-      </aside>
-      <main className="main" id="main" inert={Boolean(detailId || teamModal)}>
-        <header className="topbar">
-          <div className="breadcrumbs">
-            Workspace<span>/</span>
-            <strong>{navigation.find((x) => x[0] === view)?.[2]}</strong>
-          </div>
-          <div className="topbar-right">
-            <span className="environment-pill">
-              <span />
-              Local reference environment
-            </span>
-            <span className={"role-pill " + role}>{role}</span>
-            <Initials name={identity.user.display_name} />
-            <button
-              className="mobile-signout"
-              aria-label="Sign out"
-              onClick={signOut}
-            >
-              <Icon name="logout" size={15} />
-            </button>
-          </div>
-        </header>
+      <div className="dispatch-masthead" inert={Boolean(detailId||teamModal)}><a className="brand" href="/">Dispatch</a><nav aria-label="Operations navigation">{navigation.map(([key,_icon,label])=><button key={key} aria-label={label} className={"nav-item "+(view===key?"selected":"")} onClick={()=>{setView(key);setSearch("");setError(null)}}>{key==="overview"?"Control room":label}</button>)}</nav><div className="dispatch-user"><span>{role} · {identity.user.display_name}</span><button aria-label="Sign out" onClick={signOut}><Icon name="logout" size={17}/></button></div></div>
+      <main className="main" id="main" inert={Boolean(detailId||teamModal)}>
         <div className="page-heading">
           <div>
-            <p className="eyebrow">OPSRELAY / OPERATIONS DESK</p>
-            <h1>{heading[0]}</h1>
-            <p>{heading[1]}</p>
+            <h1>{view==="overview"?"Operations control room":navigation.find(x=>x[0]===view)?.[2]}</h1><p>{view==="overview"?"Approval before delivery · Independent local receiver · No payment handling":heading[1]}</p>
           </div>
-          <div className="heading-actions">
+          <div className="heading-actions"><label className="workspace-picker"><span className="sr-only">Active workspace</span><select aria-label="Active workspace" value={workspaceId} onChange={e=>switchWorkspace(e.target.value)}>{identity.workspaces.map(w=><option key={w.id} value={w.id}>{w.name}</option>)}</select></label>
             <button className="button secondary" onClick={download}>
               <Icon name="download" size={14} />
               Export workspace
@@ -919,229 +761,15 @@ export default function App() {
           </div>
         ) : (
           <>
-            {view === "overview" && (
-              <>
-                <section className="metric-grid" aria-label="Workspace metrics">
-                  {[
-                    [
-                      "box",
-                      "Total orders",
-                      overview.total_orders,
-                      "Observed in this workspace",
-                      "total",
-                    ],
-                    [
-                      "clock",
-                      "Waiting for approval",
-                      overview.pending_approvals,
-                      "A human decision comes first",
-                      "pending",
-                    ],
-                    [
-                      "check",
-                      "Delivered",
-                      overview.delivered,
-                      "Confirmed by a receiver receipt",
-                      "delivered",
-                    ],
-                    [
-                      "alert",
-                      "Needs recovery",
-                      overview.dead_letters,
-                      "Delivery stopped after 3 attempts",
-                      "dead",
-                    ],
-                  ].map(([icon, label, value, sub, key]) => (
-                    <article key={String(key)} className={"metric-card " + key}>
-                      <div>
-                        <span>{label}</span>
-                        <span className="metric-icon">
-                          <Icon name={String(icon)} size={17} />
-                        </span>
-                      </div>
-                      <strong data-testid={"metric-" + key}>{value}</strong>
-                      <p>{sub}</p>
-                    </article>
-                  ))}
-                </section>
-                <section className="workflow-banner">
-                  <div className="workflow-banner-title">
-                    <span className="workflow-icon">
-                      <Icon name="relay" size={21} />
-                    </span>
-                    <div>
-                      <span className="eyebrow">REFERENCE WORKFLOW</span>
-                      <h2>Order intake → approval → fulfillment</h2>
-                    </div>
-                    <span className="workflow-version">v1 · USD orders</span>
-                  </div>
-                  <div className="workflow-stages">
-                    {[
-                      [
-                        "plug",
-                        "Signed intake",
-                        overview.total_orders + " received",
-                      ],
-                      [
-                        "shield",
-                        "Review gate",
-                        overview.pending_approvals + " waiting",
-                      ],
-                      [
-                        "relay",
-                        "Delivery queue",
-                        orders.filter((o) => o.status === "queued").length +
-                          " in progress",
-                      ],
-                      [
-                        "check",
-                        "Receiver receipt",
-                        overview.delivered + " confirmed",
-                      ],
-                    ].map(([icon, label, value], index) => (
-                      <div className="stage-pair" key={label}>
-                        <div className="workflow-stage">
-                          <Icon name={icon} size={16} />
-                          <span>
-                            <strong>{label}</strong>
-                            <small>{value}</small>
-                          </span>
-                        </div>
-                        {index < 3 && <Icon name="arrow" size={14} />}
-                      </div>
-                    ))}
-                  </div>
-                  <p>
-                    <Icon name="info" size={12} />
-                    Incoming signatures are checked. High-value orders wait for
-                    review. Deliveries use a stable idempotency key.
-                  </p>
-                </section>
-                <div className="overview-columns">
-                  <section className="panel approvals-panel">
-                    <div className="panel-heading">
-                      <h2>
-                        Waiting on your team
-                        <span>{overview.pending_approvals}</span>
-                      </h2>
-                      <button onClick={() => setView("approvals")}>
-                        View queue
-                        <Icon name="arrow" size={13} />
-                      </button>
-                    </div>
-                    {approvals.length ? (
-                      <div className="compact-orders">
-                        {approvals.slice(0, 4).map((order) => (
-                          <button
-                            key={order.id}
-                            onClick={() => openOrder(order.id)}
-                          >
-                            <Initials
-                              name={order.customer}
-                              className="customer-avatar"
-                            />
-                            <span>
-                              <strong>
-                                {order.order_number}
-                                <small>{order.customer}</small>
-                              </strong>
-                              <em>Above the auto-dispatch limit</em>
-                            </span>
-                            <b>{money(order.amount_cents)}</b>
-                            <Icon name="chevron" size={13} />
-                          </button>
-                        ))}
-                      </div>
-                    ) : (
-                      <Empty
-                        title="Nothing waiting for review."
-                        body="Orders above the configured limit appear here."
-                      />
-                    )}
-                    <div className="panel-foot">
-                      <Icon name="shield" size={12} />
-                      Only owners and operators can record a decision.
-                    </div>
-                  </section>
-                  <section className="panel activity-panel">
-                    <div className="panel-heading">
-                      <h2>Recent activity</h2>
-                      <button onClick={() => setView("audit")}>
-                        Full trail
-                        <Icon name="arrow" size={13} />
-                      </button>
-                    </div>
-                    <div className="activity-list">
-                      {overview.recent_audit.slice(0, 5).map((event, index) => (
-                        <div key={index}>
-                          <span
-                            className={
-                              "activity-icon " +
-                              (event.action.includes("dead_letter")
-                                ? "warning"
-                                : "")
-                            }
-                          >
-                            <Icon
-                              name={
-                                event.action.includes("delivered")
-                                  ? "check"
-                                  : event.action.includes("retry")
-                                    ? "retry"
-                                    : event.action.includes("dead_letter")
-                                      ? "alert"
-                                      : "clock"
-                              }
-                              size={13}
-                            />
-                          </span>
-                          <span>
-                            <strong>{activity(event.action)}</strong>
-                            <small>
-                              {event.actor || "System"} ·{" "}
-                              {moment(event.created_at)}
-                            </small>
-                          </span>
-                        </div>
-                      ))}
-                    </div>
-                    <div className="observed-value">
-                      <span>
-                        Observed order value
-                        <strong>{money(overview.observed_order_value)}</strong>
-                      </span>
-                      <small>
-                        USD order amounts.
-                        <br />
-                        This system executes no payments.
-                      </small>
-                    </div>
-                  </section>
-                </div>
-                <section className="panel recent-orders">
-                  <div className="panel-heading">
-                    <h2>
-                      Recent orders<span>{overview.total_orders}</span>
-                    </h2>
-                    <span className="live-label">
-                      <span />
-                      Current workspace data
-                    </span>
-                  </div>
-                  {orders.length ? (
-                    <OrderTable
-                      values={orders.slice(0, 6)}
-                      onOpen={openOrder}
-                    />
-                  ) : (
-                    <Empty
-                      title="An empty desk. A clear start."
-                      body="Load the signed synthetic examples to explore approvals and delivery recovery."
-                    />
-                  )}
-                </section>
-              </>
-            )}
+            {view === "overview"&&<>
+              <section className="dispatch-stages" aria-label="Order workflow">{[["file","Signed intake",overview.total_orders,"total"],["shield","Review gate",overview.pending_approvals,"pending"],["box","Delivery queue",orders.filter(o=>o.status==="queued").length,"queue"],["check","Receiver receipts",overview.delivered,"delivered"]].map(([icon,label,value,key],i)=><div className="stage" key={String(key)}><Icon name={String(icon)} size={25}/><span>{label}</span><strong data-testid={"metric-"+key}>{value}</strong>{i<3&&<Icon name="arrow" size={20}/>}</div>)}</section>
+              <div className="control-grid">
+                <section className="panel approval-rail"><div className="panel-heading"><h2>Approval queue <span>{overview.pending_approvals}</span></h2><button onClick={()=>setView("approvals")}>View queue</button></div><p className="panel-intro">Orders above the configured threshold wait for a recorded decision before delivery.</p>{approvals.length?<div className="approval-cards">{approvals.slice(0,4).map(o=><button key={o.id} onClick={()=>openOrder(o.id)}><span><strong>{o.order_number}</strong><small>{o.customer}</small></span><span><b>{money(o.amount_cents)}</b><small>USD</small></span><Icon name="chevron" size={16}/></button>)}</div>:<Empty title="Nothing waiting for review." body="Orders above the configured limit appear here."/>}<p className="rail-policy">Manual review above {integrations[0]?money(integrations[0].approval_threshold):"—"}. Only owners and operators may record a decision.</p></section>
+                <section className="panel order-ledger"><div className="panel-heading"><h2>Order ledger <span>{overview.total_orders}</span></h2><span className="tiny-label">Current workspace</span></div><p className="panel-intro">All workspace orders. A confirmed receipt is required for delivered status.</p>{orders.length?<OrderTable values={orders} onOpen={openOrder}/>:<Empty title="No orders in this workspace." body="Load signed synthetic examples to inspect approval and delivery recovery."/>}<p className="ledger-foot">Observed order value {money(overview.observed_order_value)} · Synthetic order amounts; this system executes no payments.</p></section>
+                <section className="panel delivery-recovery"><div className="panel-heading"><h2>Delivery recovery <span data-testid="metric-dead">{overview.dead_letters}</span></h2><button onClick={()=>setView("deliveries")}>View deliveries</button></div><p className="panel-intro">Inspect the failure, repair the local reference receiver and replay when ready.</p><div className="table-scroll"><table><thead><tr><th>Order</th><th>Issue</th><th>Attempts</th><th>Updated</th></tr></thead><tbody>{orders.filter(o=>["dead_letter","retry_wait","sending","queued"].includes(o.delivery_state??"")).map(o=><tr key={o.id}><td><button className="order-link" onClick={()=>openOrder(o.id)}>{o.order_number}</button></td><td>{statuses[o.delivery_state??""]??o.delivery_state}</td><td>{o.attempts} / 3</td><td>{moment(o.updated_at)}</td></tr>)}</tbody></table></div>{!orders.some(o=>["dead_letter","retry_wait","sending","queued"].includes(o.delivery_state??""))&&<p className="no-recovery">No delivery currently needs recovery or retry.</p>}</section>
+                <section className="panel event-stream"><div className="panel-heading"><h2>Event stream</h2><button onClick={()=>setView("audit")}>Full trail</button></div><p className="panel-intro">Actual workspace events, decisions and receiver outcomes.</p><div className="activity-list">{overview.recent_audit.slice(0,4).map((e,i)=><div key={i}><Icon name={e.action.includes("delivered")?"check":e.action.includes("retry")?"retry":e.action.includes("dead_letter")?"alert":"clock"} size={19}/><span><strong>{activity(e.action)}</strong><small>{e.actor||"System"}</small></span><time>{moment(e.created_at)}</time></div>)}</div></section>
+              </div>
+            </>}
             {view === "approvals" && (
               <section className="panel">
                 <div className="panel-heading">
@@ -1462,7 +1090,7 @@ export default function App() {
                 <div className="team-list">
                   {members.map((member) => (
                     <article key={member.id}>
-                      <Initials name={member.display_name} />
+                      
                       <div>
                         <h3>
                           {member.display_name}
@@ -1560,7 +1188,7 @@ export default function App() {
             ) : (
               <>
                 <div className="order-summary">
-                  <Initials name={detail.customer} />
+                  
                   <span>
                     <strong>{detail.customer}</strong>
                     <small>Received {moment(detail.created_at)}</small>
@@ -1659,7 +1287,7 @@ export default function App() {
                         </span>
                       </div>
                       {detail.delivery.receipt && (
-                        <div className="receipt">
+                        <div className="receipt" role="status" aria-live="polite">
                           <Icon name="check" size={14} />
                           <span>
                             Receiver confirmed

@@ -5,7 +5,7 @@ from .config import Settings
 
 
 def main():
-    parser = argparse.ArgumentParser(description="OpsRelay local reference application")
+    parser = argparse.ArgumentParser(description="Dispatch local reference application")
     parser.add_argument(
         "command", choices=["serve", "receiver"], nargs="?", default="serve"
     )

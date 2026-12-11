@@ -45,7 +45,7 @@ The signing key stays hidden. Pausing intake does not cancel previously queued w
 This capture occurs after the recorded review/replay actions, so counts differ
 from the initial seven-event overview.
 
-<img src="images/mobile.png" width="390" alt="Actual OpsRelay mobile workspace after approval and recovery actions">
+<img src="images/mobile.png" width="390" alt="Actual Dispatch mobile workspace after approval and recovery actions">
 
 [The actual exported workspace](evidence/workspace-export.json) retains the later
 recorded states and audit actions. [Native recovery evidence](evidence/native-runtime.json)

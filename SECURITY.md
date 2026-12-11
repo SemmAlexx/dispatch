@@ -1,6 +1,6 @@
 # Reference environment security scope
 
-OpsRelay binds to loopback and is not published as a public service. Keep private
+Dispatch binds to loopback and is not published as a public service. Keep private
 runtime files out of Git. The app uses hashed sessions/passwords, CSRF/origin
 checks, current roles, business-record RLS, composite tenant keys, signed webhook
 bodies and bounded requests. These controls are tested, not a security certification.

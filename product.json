@@ -1,6 +1,6 @@
 {
   "slug": "opsrelay",
-  "name": "OpsRelay",
+  "name": "Dispatch",
   "tagline": "Your operations, in sync.",
   "summary": "A local multi-workspace order approval and delivery tool with signed intake, real PostgreSQL isolation, durable retries and an independent local receiver.",
   "stack": "React \u00b7 TypeScript \u00b7 FastAPI \u00b7 PostgreSQL \u00b7 Webhooks",
@@ -27,6 +27,10 @@
     [
       "docs/images/mobile.png",
       "Mobile"
+    ],
+    [
+      "docs/images/dead-letter.png",
+      "Failed delivery before recovery"
     ]
   ],
   "video": "docs/walkthrough.webm",
@@ -42,5 +46,7 @@
   "boundary": "One fixed synthetic order-to-fulfillment workflow and local receiver. No external connector, arbitrary outbound target, hosted authentication, billing or public production deployment. Reference limits are documented.",
   "state": "Keep the private .opsrelay database, matching master key and configuration together. The launcher leaves its dedicated PostgreSQL cluster available after the HTTP processes stop. To stop it, run .venv/bin/python scripts/local_postgres.py stop --bin /path/to/PostgreSQL/bin. Never reset a database to resolve a missing key.",
   "access": "Create an account locally. No shared public password is embedded. Roles and workspace isolation apply to the real PostgreSQL-backed state.",
-  "version": "1.0.0"
+  "version": "1.2.0",
+  "previousName": "OpsRelay",
+  "repositorySlug": "dispatch"
 }

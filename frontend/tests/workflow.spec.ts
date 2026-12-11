@@ -39,7 +39,7 @@ async function login(page: Page, key = "owner") {
     .fill(accounts[key].password);
   await page.getByRole("button", { name: "Sign in to workspace" }).click();
   await expect(
-    page.getByRole("heading", { name: "Your operations, in sync." }),
+    page.getByRole("heading", { name: "Operations control room" }),
   ).toBeVisible();
   await expect(page.getByTestId("metric-total")).toBeVisible();
 }
@@ -283,7 +283,7 @@ test("audit search and actual workspace JSON export work after reload", async ({
     .click();
   const download = await pending;
   const value = JSON.parse(await fs.readFile((await download.path())!, "utf8"));
-  expect(value.application).toBe("OpsRelay 0.1.0");
+  expect(value.application).toBe("Dispatch 0.1.0");
   expect(value.orders.length).toBe(7);
   expect(value.audit.some((a: any) => a.action === "order.approved")).toBe(
     true,

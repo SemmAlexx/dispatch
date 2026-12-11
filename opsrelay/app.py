@@ -177,7 +177,7 @@ def create_app(settings):
         version = database.version()
         if version["bypasses_rls"]:
             raise RuntimeError(
-                "OpsRelay must run with a non-superuser, NOBYPASSRLS application role."
+                "Dispatch must run with a non-superuser, NOBYPASSRLS application role."
             )
         if settings.worker_enabled:
             worker.start()
@@ -186,8 +186,8 @@ def create_app(settings):
             worker.stop()
 
     app = FastAPI(
-        title="OpsRelay",
-        version="0.1.0",
+        title="Dispatch",
+        version="1.2.0",
         lifespan=lifespan,
         docs_url=None,
         redoc_url=None,
@@ -476,7 +476,7 @@ def create_app(settings):
         from fastapi.encoders import jsonable_encoder
 
         data = {
-            "application": "OpsRelay 0.1.0",
+            "application": "Dispatch 1.2.0",
             "scope": "Current authenticated workspace; synthetic reference-receiver workflow, no payment execution.",
             "orders": store.list_orders(value["workspace_id"]),
             "audit": store.audit_log(value["workspace_id"]),

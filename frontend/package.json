@@ -1,6 +1,6 @@
 {
-  "name": "opsrelay-workspace",
-  "version": "1.0.0",
+  "name": "dispatch-frontend",
+  "version": "1.2.0",
   "private": true,
   "type": "module",
   "scripts": {
@@ -9,6 +9,7 @@
     "test:e2e": "playwright test"
   },
   "dependencies": {
+    "@phosphor-icons/react": "2.1.10",
     "react": "19.3.1",
     "react-dom": "19.3.1"
   },
