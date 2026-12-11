@@ -300,7 +300,7 @@ def create_app(settings):
         version = database.version()
         return {
             "status": "ok",
-            "version": "0.1.0",
+            "version": "1.2.0",
             "database": "PostgreSQL",
             "application_role_bypasses_rls": version["bypasses_rls"],
             "receiver": "local-reference",
