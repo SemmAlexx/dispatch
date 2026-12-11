@@ -26,3 +26,9 @@ The verification record documents 27 backend checks including native crash/resta
 One fixed synthetic order-to-fulfillment workflow and local receiver. No external connector, arbitrary outbound target, hosted authentication, billing or public production deployment. Reference limits are documented.
 
 Original self-initiated portfolio work developed with AI assistance. All public example data is synthetic; customer contracts, revenue and external deployment are not fabricated.
+
+## Current 1.2 release
+
+**Dispatch 1.2.0** uses a distinct working interface: Operations control room: required approval notes, durable delivery attempts and independent receiver receipts. Current captures come from the actual local application. [Paired design QA](../design-qa.md) and [implementation CI](https://github.com/SemmAlexx/dispatch/actions/runs/48826014870) record the observations; the original verification below remains historical evidence. The retained 1.0 video shows the earlier name/interface.
+
+27 domain/contract checks and 14 browser scenarios passed on the implementation commit. One fixed synthetic order-to-fulfillment workflow and local receiver. No external connector, arbitrary outbound target, hosted authentication, billing or public production deployment. Reference limits are documented.

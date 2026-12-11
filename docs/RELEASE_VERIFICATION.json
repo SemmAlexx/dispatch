@@ -1,45 +1,33 @@
 {
-  "release": "1.0.0",
+  "release": "1.2.0",
   "checked": "2026-12-11",
-  "platform": "macOS Apple Silicon",
-  "scope": "Original complete local workflow; public site is a recorded product walkthrough, not a hosted backend.",
-  "lockedInstallAndProductionBuild": true,
-  "prerequisiteCheck": true,
-  "checks": [
+  "product": "Dispatch",
+  "previousName": "OpsRelay",
+  "repositorySlug": "dispatch",
+  "concept": "Operations control room: required approval notes, durable delivery attempts and independent receiver receipts",
+  "implementationCommit": "a9cc244786f383933c78a407f2f9ad184a68eb54",
+  "implementationCiRun": "https://github.com/SemmAlexx/opsrelay/actions/runs/48826014870",
+  "ciConclusion": "success",
+  "domainOrContractChecksPassed": 27,
+  "browserScenariosPassed": 14,
+  "additionalNativeIntegrationChecksPassed": 0,
+  "nativeProductionBuildPassed": true,
+  "nativeInAppBrowserFlowsPassed": true,
+  "designQa": "passed",
+  "pairedVisualEvidence": "../design-qa.md",
+  "dependencyChangesComparedWithPreviousMain": [
     {
-      "check": "backend",
-      "exitCode": 0,
-      "summary": [
-        "27 passed, 1 warning in 24.73s"
-      ]
-    },
-    {
-      "check": "python-dependencies",
-      "exitCode": 0,
-      "summary": []
-    },
-    {
-      "check": "browser",
-      "exitCode": 0,
-      "summary": [
-        "14 passed (13.9s)"
-      ]
-    },
-    {
-      "check": "npm-audit",
-      "exitCode": 0,
-      "summary": []
-    },
-    {
-      "check": "showcase-build",
-      "exitCode": 0,
-      "summary": []
+      "package": "node_modules/@phosphor-icons/react",
+      "before": null,
+      "after": "2.1.10",
+      "license": "MIT"
     }
   ],
-  "thirdPartyDependencyLocksUnchanged": [
-    "frontend/package-lock.json",
-    "requirements.lock"
-  ],
-  "originalSyntheticPublicExamples": true,
-  "modelEvaluationRetained": null
+  "privateStateExcluded": true,
+  "originalSyntheticExamples": true,
+  "publicCaptures": "Current 1.2 application; real retained state",
+  "video": "Historical 1.0 recording, explicitly labelled with previous interface/name",
+  "previousReleaseRecord": "evidence/release-1.0.0-verification.json",
+  "scope": "One fixed synthetic order-to-fulfillment workflow and local receiver. No external connector, arbitrary outbound target, hosted authentication, billing or public production deployment. Reference limits are documented.",
+  "finalPublicationGate": "Exact final source CI, source/history secret scan, license/privacy/large-file review, source/archive equality, release download hashes and every live public file are required before completion."
 }

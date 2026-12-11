@@ -41,3 +41,7 @@ This is a dependency/license metadata review, not a legal opinion or a general
 security certification. No new rights were assigned to any private application.
 
 The generated visual in `docs/design/selected-concept.png` is a labelled design target. Actual application captures are used in the public walkthrough. System fonts are referenced without bundling font files. Phosphor React is restored from its exact npm lock and retains its upstream MIT notice in the installed package; no third-party source is vendored.
+
+## Current 1.2 presentation
+
+Current product screenshots are actual captures of original synthetic local workflows. Generated images under docs/design are labelled visual targets and are not product screenshots or browser evidence. System fonts are not redistributed. The only added locked package relative to the previous main release is Phosphor React 2.1.10 (MIT); other package versions remain unchanged. Original dependency licenses and notices remain applicable.

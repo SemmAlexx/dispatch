@@ -114,3 +114,9 @@ No production connector, public identity lifecycle, external customer dataset,
 payment, billing, large-scale load, disaster-recovery/SLA or security certification
 is claimed. The verified scope is this bounded reference workflow and its stated
 failure semantics. All included order/account data is synthetic.
+
+## Current 1.2 release
+
+**Dispatch 1.2.0** uses a distinct working interface: Operations control room: required approval notes, durable delivery attempts and independent receiver receipts. Current captures come from the actual local application. [Paired design QA](../design-qa.md) and [implementation CI](https://github.com/SemmAlexx/dispatch/actions/runs/48826014870) record the observations; the original verification below remains historical evidence. The retained 1.0 video shows the earlier name/interface.
+
+27 domain/contract checks and 14 browser scenarios passed on the implementation commit. One fixed synthetic order-to-fulfillment workflow and local receiver. No external connector, arbitrary outbound target, hosted authentication, billing or public production deployment. Reference limits are documented.

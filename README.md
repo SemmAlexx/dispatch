@@ -1,5 +1,10 @@
 # Dispatch
 
+**Current release: [Dispatch 1.2.0](https://github.com/SemmAlexx/dispatch/releases/tag/v1.2.0).** Operations control room: required approval notes, durable delivery attempts and independent receiver receipts. [Current product captures](https://semmalexx.github.io/dispatch/) · [Design checks](design-qa.md) · [Name and compatibility](docs/NAME_CHANGE.md).
+
+The full application runs locally. Public pages contain actual captures and a clearly labelled historical 1.0 recording. One fixed synthetic order-to-fulfillment workflow and local receiver. No external connector, arbitrary outbound target, hosted authentication, billing or public production deployment. Reference limits are documented.
+
+
 **Local product release 1.2** · [Watch the real product](https://semmalexx.github.io/dispatch/) · [Download release](https://github.com/SemmAlexx/dispatch/releases/tag/v1.2.0) · [User guide](docs/USER_GUIDE.md) · [Released scope](docs/RELEASE_SCOPE.md)
 
 The public walkthrough contains actual screens and a real local recording. Install the full application on your own machine with the prerequisite check, installer and launcher in the user guide.
