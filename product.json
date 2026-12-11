@@ -1,0 +1,46 @@
+{
+  "slug": "opsrelay",
+  "name": "OpsRelay",
+  "tagline": "Your operations, in sync.",
+  "summary": "A local multi-workspace order approval and delivery tool with signed intake, real PostgreSQL isolation, durable retries and an independent local receiver.",
+  "stack": "React \u00b7 TypeScript \u00b7 FastAPI \u00b7 PostgreSQL \u00b7 Webhooks",
+  "localUrl": "http://127.0.0.1:8796",
+  "postgres": true,
+  "python": true,
+  "pythonApp": true,
+  "start": [
+    "scripts/run_demo.py"
+  ],
+  "screens": [
+    [
+      "docs/images/overview.png",
+      "Operations overview"
+    ],
+    [
+      "docs/images/approval-receipt.png",
+      "Approval queue"
+    ],
+    [
+      "docs/images/recovery.png",
+      "Delivery evidence"
+    ],
+    [
+      "docs/images/mobile.png",
+      "Mobile"
+    ]
+  ],
+  "video": "docs/walkthrough.webm",
+  "guide": "docs/OPERATIONS.md",
+  "verification": "docs/VERIFICATION.md",
+  "checks": "27 backend checks including native crash/restart, and 14 Chromium scenarios",
+  "flow": [
+    "Create a local workspace or sign into a generated synthetic browser-test account.",
+    "Load signed sample orders and inspect approvals, confirmed deliveries and dead letters.",
+    "Record a review decision, inspect the independent receiver receipt and recover a failed delivery.",
+    "Review tenant-scoped audit/history and export workspace evidence."
+  ],
+  "boundary": "One fixed synthetic order-to-fulfillment workflow and local receiver. No external connector, arbitrary outbound target, hosted authentication, billing or public production deployment. Reference limits are documented.",
+  "state": "Keep the private .opsrelay database, matching master key and configuration together. The launcher leaves its dedicated PostgreSQL cluster available after the HTTP processes stop. To stop it, run .venv/bin/python scripts/local_postgres.py stop --bin /path/to/PostgreSQL/bin. Never reset a database to resolve a missing key.",
+  "access": "Create an account locally. No shared public password is embedded. Roles and workspace isolation apply to the real PostgreSQL-backed state.",
+  "version": "1.0.0"
+}

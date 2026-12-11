@@ -1,5 +1,9 @@
 # OpsRelay
 
+**Local product release 1.0** · [Watch the real product](https://semmalexx.github.io/opsrelay/) · [Download release](https://github.com/SemmAlexx/opsrelay/releases/tag/v1.0.0) · [User guide](docs/USER_GUIDE.md) · [Released scope](docs/RELEASE_SCOPE.md)
+
+The public walkthrough contains actual screens and a real local recording. Install the full application on your own machine with the prerequisite check, installer and launcher in the user guide.
+
 **Operations, with a clear trail.** A real PostgreSQL application for signed order
 intake, human approval and durable webhook delivery, with separate company
 workspaces, authenticated users and server-enforced roles.
